@@ -35,4 +35,4 @@ Thank you!
 [kitchensink]: https://github.com/katzer/cordova-plugin-badge/tree/example
 [set]: https://github.com/katzer/cordova-plugin-badge/wiki/03.-Set-Badge
 [samples]: https://github.com/katzer/cordova-plugin-badge/wiki/07.-Samples
-[changelog]: https://github.com/katzer/cordova-plugin-badge/wiki/Upgrade-Guide
+[changelog]: https://github.com/katzer/cordova-plugin-badge/wiki/08.-Changelog
