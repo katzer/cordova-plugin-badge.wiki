@@ -22,7 +22,7 @@ The plugin offers a kitchen sink sample app. Check out the cordova project and r
 Find out more informations [here][kitchensink].
 
 ### What's new
-We are proud to announce our newest release version 0.6.x. Beside the hard work at the office and at the weekends it contains a lot of goodies, new features and easy to use APIs.
+We are proud to announce our newest release version 0.7.x. Beside the hard work at the office and at the weekends it contains a lot of goodies, new features and easy to use APIs.
 
 Find out more informations [here][changelog].
 
