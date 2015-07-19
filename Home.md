@@ -1,7 +1,3 @@
-Welcome to the Badge wiki!
-
-Here is right place to find all kind of informations about the badge plugin, it's API, examples and how to use it.
-
 What are you looking for?
 
 ### I want to get a quick overview
