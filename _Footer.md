@@ -1,4 +1,4 @@
-© 2013-2015 appPlant UG, Inc. All rights reserved
+© 2013-2016 appPlant UG, Inc. All rights reserved
 
 Your support is needed. If you use the plugin please support us in order to ensure further development.
 
