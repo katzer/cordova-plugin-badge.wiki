@@ -22,11 +22,6 @@ We are proud to announce our newest release version 0.7.x. Beside the hard work 
 
 Find out more informations [here][changelog].
 
-### How can I support the further development?
-Your support is needed. If you use the plugin please support us in order to ensure further development and send us a drop through the donation button.
-
-Thank you!
-
 
 [kitchensink]: https://github.com/katzer/cordova-plugin-badge/tree/example
 [set]: https://github.com/katzer/cordova-plugin-badge/wiki/03.-Set-Badge
